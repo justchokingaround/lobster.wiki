@@ -1,0 +1,1 @@
+This section covers how the configuration of lobster works
