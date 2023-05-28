@@ -1,0 +1,1 @@
+This value, is by default set to your $EDITOR environment variable. If that is not found, it will use vim.
