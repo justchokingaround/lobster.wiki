@@ -43,6 +43,9 @@ or
 lobster --edit
 ```
 
+https://github.com/justchokingaround/lobster/assets/44473782/0e3d1bc5-55a7-4179-a8fb-31660ca84bec
+
+
 ## Player
 
 - The `player` variable is used to set the default player for lobster to use
@@ -63,6 +66,11 @@ player=celluloid
 ```
 
 Note: only `mpv` supports the history feature, other players can only be used to stream content
+
+
+https://github.com/justchokingaround/lobster/assets/44473782/bc5ef9ac-246a-4225-a351-b90cb6d72f86
+
+
 
 ## Download Directory
 
@@ -88,6 +96,9 @@ or
 ```sh
 lobster --download
 ```
+
+https://github.com/justchokingaround/lobster/assets/44473782/f6545bc0-a675-45b2-8ccd-4ed438c08029
+
 
 ## Provider
 
@@ -131,6 +142,9 @@ or
 lobster --continue
 ```
 
+https://github.com/justchokingaround/lobster/assets/44473782/8d323c47-157f-436c-9b31-4d21f6dd06d9
+
+
 ## Subtitle Language
 
 - The `subs_language` variable is used to set the default subtitle language for lobster to use
@@ -143,6 +157,8 @@ Example (using spanish):
 ```sh
 subs_language=spanish
 ```
+
+https://github.com/justchokingaround/lobster/assets/44473782/79ea608d-95e3-4f93-ab8a-78734544215a
 
 ## History File
 
@@ -169,6 +185,8 @@ Example:
 use_external_menu=1
 ```
 
+https://github.com/justchokingaround/lobster/assets/44473782/5f633e48-d9e6-48e1-a9ea-c3ac7dd07f98
+
 ## Image Preview
 
 - The `image_preview` variable is used to set the default image preview feature for lobster to use
@@ -193,6 +211,8 @@ Example using fzf:
 image_preview=1
 ```
 
+https://github.com/justchokingaround/lobster/assets/44473782/92102ed6-8875-43ce-9e2a-aece1008e01d
+
 Example using rofi (with a custom theme):
 
 ```sh
@@ -200,6 +220,8 @@ use_external_menu=1
 image_preview=1
 image_config_path=~/.config/rofi/styles/launcher.rasi
 ```
+
+https://github.com/justchokingaround/lobster/assets/44473782/b6265fa6-bc1c-4a4f-ad1a-61d33a553674
 
 ## Debug Mode
 
@@ -226,3 +248,5 @@ download_video() {
   yt-dlp "$1" --no-skip-unavailable-fragments --fragment-retries infinite -N 16 -o "$3/$2".mp4
 }
 ```
+
+https://github.com/justchokingaround/lobster/assets/44473782/d85c881a-b7b5-4202-8e64-c55b5b10a782
