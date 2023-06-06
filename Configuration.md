@@ -10,7 +10,8 @@
 8. <a href="#rofi">Rofi</a>
 9. <a href="#image-preview">Image Preview</a>
 10. <a href="#debug">Debug</a>
-11. <a href="#download-video">Download Video</a>
+11. <a href="#quiet">Quiet</a>
+12. <a href="#download-video">Download Video</a>
 
 ## Introduction
 
@@ -231,6 +232,12 @@ https://github.com/justchokingaround/lobster/assets/44473782/b6265fa6-bc1c-4a4f-
 - After running the script with the debug mode enabled, you can find the debug log in the `/tmp/lobster.log` file
 
 Note: fzf prints the finder to stderr, so this will also be redirected to stdout, and by extension printed to the terminal and saved to the log file.
+
+## Quiet
+
+- The `quiet_output` variable is used to either print the output from mpv when playing a video, or not
+- By default, this value is set to `0` (meaning that mpv prints out all of the information to stdout as it normally does)
+- Accepted values are `0` and `1`
 
 ## Download Video Function
 
