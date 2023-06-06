@@ -238,6 +238,7 @@ Note: fzf prints the finder to stderr, so this will also be redirected to stdout
 - The `quiet_output` variable is used to either print the output from mpv when playing a video, or not
 - By default, this value is set to `0` (meaning that mpv prints out all of the information to stdout as it normally does)
 - Accepted values are `0` and `1`
+- Note that this only works for mpv
 
 ## Download Video Function
 
