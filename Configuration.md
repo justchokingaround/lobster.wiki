@@ -269,4 +269,6 @@ ueberzug_x=$(($(tput cols) - 70))
 ueberzug_y=$(($(tput lines) / 10))
 ueberzug_max_width=100
 ueberzug_max_height=100
+ueberzug_output=sixel
+
 ```
