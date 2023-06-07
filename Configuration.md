@@ -12,6 +12,7 @@
 10. <a href="#debug">Debug</a>
 11. <a href="#quiet">Quiet</a>
 12. <a href="#download-video">Download Video</a>
+13. <a href="#ueberzug-settings">Uberzug Settings</a>
 
 ## Introduction
 
@@ -258,3 +259,14 @@ download_video() {
 ```
 
 https://github.com/justchokingaround/lobster/assets/44473782/d85c881a-b7b5-4202-8e64-c55b5b10a782
+
+## Ueberzug settings
+
+Here are the settings you can modify for the ueberzug window, that is used in the fzf preview
+```sh
+preview_window_size=50%
+ueberzug_x=$(($(tput cols) - 70))
+ueberzug_y=$(($(tput lines) / 10))
+ueberzug_max_width=100
+ueberzug_max_height=100
+```
